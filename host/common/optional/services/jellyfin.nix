@@ -1,19 +1,14 @@
 {
-  inputs,
   pkgs,
   user,
   ...
 }: let
-  pkgs-stable = import inputs.nixpkgs-stable {
-    inherit (pkgs.stdenv.hostPlatform) system;
-    config.allowUnfree = true;
-  };
   domain = "media.valyntyler.com";
   port = 8096;
 in {
   services.jellyfin = {
     inherit user;
-    package = pkgs-stable.jellyfin;
+    package = with pkgs; jellyfin;
     enable = true;
     openFirewall = true;
   };
