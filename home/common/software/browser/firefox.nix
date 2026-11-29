@@ -3,6 +3,7 @@
     enable = true;
     configPath = "${config.xdg.configHome}/mozilla/firefox";
     policies = {
+      PasswordManagerEnabled = false;
       DisableTelemetry = true;
       EnableTrackingProtection = {
         Value = true;
