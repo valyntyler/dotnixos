@@ -10,13 +10,16 @@
       SDL_image
       SDL_mixer
       SDL_ttf
+      acl
       alsa-lib
       at-spi2-atk
       at-spi2-core
       atk
+      attr
       bzip2
       cairo
       cups
+      curl
       curlWithGnuTls
       dbus
       dbus-glib
@@ -50,14 +53,19 @@
       libdrm
       libgcrypt
       libgpg-error
+      libice
       libidn
       libjack2
       libjpeg
       libmikmod
       libogg
+      libpciaccess
       libpulseaudio
       librsvg
       libsamplerate
+      libsm
+      libsodium
+      libssh
       libthai
       libtheora
       libtiff
@@ -67,9 +75,26 @@
       libvdpau
       libvorbis
       libvpx
+      libx11
+      libxcb
+      libxcomposite
       libxcrypt-legacy
+      libxcursor
+      libxdamage
+      libxext
+      libxfixes
+      libxft
+      libxi
+      libxinerama
       libxkbcommon
       libxml2
+      libxmu
+      libxrandr
+      libxrender
+      libxscrnsaver
+      libxt
+      libxtst
+      libxxf86vm
       mesa
       nspr
       nss
@@ -80,30 +105,12 @@
       python3
       speex
       stdenv.cc.cc
+      systemd
       tbb
       udev
+      util-linux
       vulkan-loader
       wayland
-      libice
-      libsm
-      libx11
-      libxscrnsaver
-      libxcomposite
-      libxcursor
-      libxdamage
-      libxext
-      libxfixes
-      libxft
-      libxi
-      libxinerama
-      libxmu
-      libxrandr
-      libxrender
-      libxt
-      libxtst
-      libxxf86vm
-      libpciaccess
-      libxcb
       xcbutil
       xcbutilimage
       xcbutilkeysyms
@@ -112,6 +119,13 @@
       xkeyboardconfig
       xz
       zlib
+      zstd
     ];
   };
+  environment.systemPackages = [
+    (pkgs.writeShellScriptBin "python" ''
+      export LD_LIBRARY_PATH=$NIX_LD_LIBRARY_PATH
+      exec -a "$0" ${pkgs.python3}/bin/python "$@"
+    '')
+  ];
 }
