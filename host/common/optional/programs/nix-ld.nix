@@ -128,4 +128,5 @@
       exec -a "$0" ${pkgs.python3}/bin/python "$@"
     '')
   ];
+  environment.localBinInPath = true;
 }
