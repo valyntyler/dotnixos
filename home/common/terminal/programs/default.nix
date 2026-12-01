@@ -17,6 +17,7 @@
     ./gitui.nix
     ./glab.nix
     ./gurk.nix
+    ./jq.nix
     ./lazygit.nix
     ./nh.nix
     ./nvf.nix
