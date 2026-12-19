@@ -3,7 +3,7 @@ let
   port = 8157;
 in {
   services.gotosocial = {
-    enable = true;
+    enable = false;
     openFirewall = true;
     setupPostgresqlDB = false;
     settings = {
