@@ -676,7 +676,6 @@
         "nixpkgs-yazi-flavors": "nixpkgs-yazi-flavors",
         "nvf": "nvf",
         "sops-nix": "sops-nix",
-        "vintagestory-nix": "vintagestory-nix",
         "wofizilla": "wofizilla",
         "zen-browser": "zen-browser"
       }
@@ -816,26 +815,6 @@
         "owner": "numtide",
         "repo": "flake-utils",
         "type": "github"
-      }
-    },
-    "vintagestory-nix": {
-      "inputs": {
-        "nixpkgs": [
-          "nixpkgs"
-        ]
-      },
-      "locked": {
-        "lastModified": 1796860742,
-        "narHash": "sha256-+8DbcW4fwBohFZ8KkMo+7yczqmSYlS428vKZbtxAJsU=",
-        "ref": "refs/heads/master",
-        "rev": "f06f48537c2f7660afda44ea27837e550b3d789d",
-        "revCount": 172,
-        "type": "git",
-        "url": "https://codeberg.org/PierreBorine/vintagestory-nix"
-      },
-      "original": {
-        "type": "git",
-        "url": "https://codeberg.org/PierreBorine/vintagestory-nix"
       }
     },
     "wofizilla": {
