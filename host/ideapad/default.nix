@@ -29,6 +29,7 @@
     # hardware
     ../common/optional/hardware/graphics.nix
     ../common/optional/hardware/nvidia.nix
+    ../common/optional/hardware/xone.nix
 
     # virtualization
     ../common/optional/virt/docker.nix
