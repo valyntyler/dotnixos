@@ -24,6 +24,7 @@
     poliedros
     refine
     rnote
+    stamp
     varia
 
     # bottles
