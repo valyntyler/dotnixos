@@ -13,6 +13,12 @@
     ../common/optional/nix-auth.nix
     ../common/optional/xdg.nix
 
+    # hardware
+    ../common/optional/hardware/graphics.nix
+    ../common/optional/hardware/nvidia.nix
+    ../common/optional/hardware/prime.nix
+    ../common/optional/hardware/xone.nix
+
     # programs
     ../common/optional/programs/appimage.nix
     ../common/optional/programs/discord.nix
@@ -30,11 +36,6 @@
     ../common/optional/services/app/kanata.nix
     ../common/optional/services/app/pipewire.nix
 
-    # hardware
-    ../common/optional/hardware/graphics.nix
-    ../common/optional/hardware/nvidia.nix
-    ../common/optional/hardware/xone.nix
-
     # virtualization
     ../common/optional/virt/docker.nix
     ../common/optional/virt/virtd.nix
@@ -47,13 +48,6 @@
   boot.lanzaboote = {
     enable = true;
     pkiBundle = "/var/lib/sbctl";
-  };
-
-  # Dual GPU
-  hardware.nvidia.prime.offload = {
-    enable = true;
-    enableOffloadCmd = true;
-    offloadCmdMainProgram = "gpu-offload";
   };
 
   # Remote build
