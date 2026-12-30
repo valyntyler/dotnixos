@@ -1,4 +1,8 @@
-{lib, ...}: {
+{
+  lib,
+  pkgs,
+  ...
+}: {
   imports = [
     ./hardware-configuration.nix
     ../common/core
@@ -38,4 +42,20 @@
   system.stateVersion = "25.11";
 
   services.fwupd.enable = lib.mkForce false;
+
+  ###
+
+  nix = {
+    distributedBuilds = true;
+    settings.builders-use-substitutes = true;
+    buildMachines = [
+      {
+        hostName = "valyntyler.com";
+        sshUser = "remotebuild";
+        sshKey = "/root/.ssh/remotebuild";
+        system = pkgs.stdenv.hostPlatform.system;
+        supportedFeatures = ["nixos-test" "big-parallel" "kvm"];
+      }
+    ];
+  };
 }
