@@ -13,6 +13,9 @@
     ../common/optional/nix-auth.nix
     ../common/optional/xdg.nix
 
+    # boot
+    ../common/optional/boot/secureboot.nix
+
     # hardware
     ../common/optional/hardware/graphics.nix
     ../common/optional/hardware/nvidia.nix
@@ -42,13 +45,6 @@
   ];
 
   system.stateVersion = "24.05";
-
-  # Secure boot
-  boot.loader.systemd-boot.enable = lib.mkForce false;
-  boot.lanzaboote = {
-    enable = true;
-    pkiBundle = "/var/lib/sbctl";
-  };
 
   # Remote build
   nix = {
