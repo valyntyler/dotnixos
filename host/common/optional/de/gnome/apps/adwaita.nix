@@ -10,7 +10,7 @@
     crosspipe
     delfin
     dissent
-    eartag
+    # eartag
     exhibit
     flare-signal
     foliate
