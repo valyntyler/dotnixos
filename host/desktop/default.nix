@@ -47,7 +47,10 @@
     isSystemUser = true;
     group = "remotebuild";
     useDefaultShell = true;
-    openssh.authorizedKeys.keyFiles = [./remotebuild.pub];
+    openssh.authorizedKeys.keyFiles = [
+      ./frame12.pub
+      ./ideapad.pub
+    ];
   };
   users.groups.remotebuild = {};
   nix.settings.trusted-users = ["remotebuild"];
