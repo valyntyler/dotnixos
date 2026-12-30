@@ -1,4 +1,8 @@
-{lib, ...}: {
+{
+  lib,
+  pkgs,
+  ...
+}: {
   imports = [
     ./hardware-configuration.nix
     ../common/core
@@ -50,5 +54,20 @@
     enable = true;
     enableOffloadCmd = true;
     offloadCmdMainProgram = "gpu-offload";
+  };
+
+  # Remote build
+  nix = {
+    distributedBuilds = true;
+    settings.builders-use-substitutes = true;
+    buildMachines = [
+      {
+        hostName = "valyntyler.com";
+        sshUser = "remotebuild";
+        sshKey = "/root/.ssh/remotebuild";
+        system = pkgs.stdenv.hostPlatform.system;
+        supportedFeatures = ["nixos-test" "big-parallel" "kvm"];
+      }
+    ];
   };
 }
