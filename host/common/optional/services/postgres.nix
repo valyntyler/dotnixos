@@ -1,8 +1,8 @@
 {
   services.postgresql = {
     enable = true;
-    port = 5432;
     enableJIT = true;
     enableTCPIP = false;
+    settings.port = 5432;
   };
 }
