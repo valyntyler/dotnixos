@@ -15,6 +15,8 @@
         "nvim"
         "yazi"
         "nvtop"
+        "org.neovim.nvim"
+        "dev.zellij.Zellij"
       ]);
     mimeApps = {
       enable = true;
@@ -27,7 +29,7 @@
         "image/jpeg" = ["org.gnome.Loupe.desktop"];
         "image/jpg" = ["org.gnome.Loupe.desktop"];
         "image/png" = ["org.gnome.Loupe.desktop"];
-        "image/svg+xml" = ["org.inkscape.Inkscape.desktop"];
+        "image/svg+xml" = ["org.gnome.Loupe.desktop"];
         "text/html" = [browser];
         "text/markdown" = ["org.gnome.gitlab.somas.Apostrophe.desktop"];
         "text/plain" = ["org.gnome.TextEditor.desktop"];
