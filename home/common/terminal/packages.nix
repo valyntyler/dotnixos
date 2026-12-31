@@ -18,7 +18,6 @@
     diceware
     dig
     duf
-    forgejo-cli
     gfold
     glow
     gnumake
