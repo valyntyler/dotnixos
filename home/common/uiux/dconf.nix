@@ -246,8 +246,9 @@
         "com.usebottles.bottles.desktop"
         "dev.geopjr.Calligraphy.desktop"
         "page.kramo.Cartridges.desktop"
-        "com.github.huluti.Coulr.desktop"
         "io.gitlab.adhami3310.Converter.desktop"
+        "net.donnybeelo.Convey.desktop"
+        "com.github.huluti.Coulr.desktop"
         "com.github.huluti.Curtail.desktop"
         "io.github.dp0sk.Crosspipe.desktop"
         "com.belmoussaoui.Decoder.desktop"
@@ -270,6 +271,7 @@
         "no.bragefuglseth.Keypunch.desktop"
         "io.github.mrvladus.List.desktop"
         "org.gnome.design.Lorem.desktop"
+        "io.gitlab.news_flash.NewsFlash.desktop"
         "com.jeffser.Nocturne.desktop"
         "io.github.nozwock.Packet.desktop"
         "io.github.alainm23.planify.desktop"
@@ -281,6 +283,7 @@
         "com.rafaelmardojai.SharePreview.desktop"
         "re.sonny.Tangram.desktop"
         "io.gitlab.liferooter.TextPieces.desktop"
+        "dev.geopjr.Tuba.desktop"
         "io.github.giantpinkrobots.varia.desktop"
         "org.gnome.gitlab.YaLTeR.VideoTrimmer.desktop"
         "app.drey.Warp.desktop"
@@ -369,7 +372,10 @@
     "org/gnome/desktop/app-folders/folders/Games" = {
       name = "Games";
       categories = ["Game"];
-      apps = ["xmcl.desktop"];
+      apps = [
+        "com.moulberry.pandoralauncher.desktop"
+        "xmcl.desktop"
+      ];
       excluded-apps = [
         "com.usebottles.bottles.desktop"
         "page.kramo.Cartridges.desktop"
@@ -499,6 +505,8 @@
         "io.github.kriptolix.Poliedros"
         "io.github.kolunmi.Bazaar"
         "net.donnybeelo.Convey"
+        "dev.geopjr.Tuba"
+        "io.gitlab.news_flash.NewsFlash"
       ];
     };
   };
