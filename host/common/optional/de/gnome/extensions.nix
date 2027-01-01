@@ -5,6 +5,7 @@
     blur-my-shell
     burn-my-windows
     caffeine
+    desktop-shortcut
     draw-on-gnome
     hide-top-bar
     just-perfection
