@@ -20,6 +20,7 @@
     ../common/optional/programs/steam.nix
 
     # services
+    ../common/optional/services/app/locate.nix
     ../common/optional/services/web/nginx.nix
     ../common/optional/services/web/collabora.nix
     ../common/optional/services/beszel.nix
